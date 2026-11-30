@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Criar loja | SpiderShop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body class="auth-page">
+  <div class="fx-layer" aria-hidden="true">
+    <span class="orb orb-1"></span><span class="orb orb-3"></span>
+    <span class="particle p-2"></span><span class="particle p-5"></span><span class="scanlines"></span>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="/"><span>Spider<span class="brand-accent">Shop</span></span></a>
+    <div class="header-actions">
+      <a class="btn btn-ghost btn-sm" href="/produtos.html">Produtos</a>
+      <a class="btn btn-ghost btn-sm" href="/login.html">Entrar</a>
+    </div>
+  </header>
+
+  <main class="auth-main">
+    <div class="auth-card">
+      <a class="brand auth-brand" href="/"><span>Spider<span class="brand-accent">Shop</span></span></a>
+      <span class="kicker">PASSO 1 DE 2</span>
+      <h1>Crie sua conta</h1>
+      <p class="modal-sub">Comece a vender em minutos. E gratis!</p>
+
+      <form id="registerFormPage" class="form-stack">
+        <label>Nome de usuario
+          <input type="text" id="regUsername" autocomplete="username" placeholder="seu_usuario" minlength="3" maxlength="30" required />
+        </label>
+        <label>E-mail
+          <input type="email" id="regEmail" autocomplete="email" placeholder="seu@email.com" required />
+        </label>
+        <label>Senha
+          <input type="password" id="regPassword" autocomplete="new-password" placeholder="Min. 8 caracteres" minlength="8" required />
+        </label>
+        <button class="btn btn-primary btn-block" type="submit">Criar conta</button>
+      </form>
+
+      <p class="switch-text">Ja tem conta? <a class="link-btn" href="/login.html">Entrar</a></p>
+      <div class="modal-security">Seus dados protegidos com criptografia de ponta.</div>
+    </div>
+
+    <div class="auth-side">
+      <span class="kicker">PASSO 2 DE 2</span>
+      <h2>Configure sua loja<br /><span class="gradient-text">e comece a vender.</span></h2>
+      <p>Depois de criar sua conta, defina o nome da loja e configure seu PIX com seguranca.</p>
+      <ul class="auth-steps">
+        <li>Criar conta e senha</li>
+        <li>Nome e descricao da loja</li>
+        <li>Chave PIX criptografada</li>
+        <li>Cadastrar produtos</li>
+      </ul>
+    </div>
+  </main>
+
+  <script src="/auth.js"></script>
+</body>
+</html>

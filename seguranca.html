@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Segurança e PIX | SpiderShop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="fx-layer" aria-hidden="true"><span class="orb orb-2"></span><span class="particle p-1"></span><span class="particle p-5"></span></div>
+  <header class="site-header">
+    <a class="brand" href="/"><span>Spider<span class="brand-accent">Shop</span></span></a>
+    <div class="header-actions">
+      <a class="btn btn-ghost btn-sm" href="/produtos.html">Produtos</a>
+      <a class="btn btn-ghost btn-sm" href="/login.html">Entrar</a>
+      <a class="btn btn-primary btn-sm" href="/criar-loja.html">Criar conta</a>
+    </div>
+  </header>
+  <main class="article-page">
+    <a class="back-link" href="/">&larr; Voltar ao início</a>
+    <span class="kicker">02 / SEGURANÇA</span>
+    <h1>Segurança e <span class="gradient-text">PIX</span></h1>
+    <p class="lead">Somos 100% confiáveis. Cada detalhe da plataforma foi pensado para proteger você, sua loja e seu dinheiro.</p>
+
+    <h2>Senhas protegidas</h2>
+    <p>Nunca armazenamos senhas em texto puro. Usamos bcrypt com salt, um dos algoritmos mais confiáveis para proteger credenciais. Mesmo que alguém acesse o banco de dados, não consegue ler sua senha.</p>
+
+    <h2>Chave PIX criptografada</h2>
+    <p>Sua chave PIX é cifrada com AES-256-GCM antes de ser salva. O sistema mostra apenas um trecho da chave (por exemplo: <code>jusc***********.com</code>) para que ninguém mais tenha acesso ao valor completo. A criptografia é autenticada, detectando qualquer alteração nos dados.</p>
+
+    <h2>Sessões assinadas</h2>
+    <p>O login cria um cookie <code>httpOnly</code> assinado com HMAC-SHA256. Isso impede que alguém falsifique sua sessão ou acesse o cookie por JavaScript. Em produção, o cookie também é <code>secure</code> (apenas HTTPS).</p>
+
+    <h2>Proteção contra ataques</h2>
+    <p>Limitamos tentativas de login para evitar força bruta, validamos todas as entradas e usamos consultas preparadas contra injeção de SQL. Headers de segurança HTTP (Helmet) protegem contra ataques comuns na web.</p>
+
+    <h2>Como configurar seu PIX com segurança</h2>
+    <ol class="article-list">
+      <li>Entre na sua conta.</li>
+      <li>Abra o painel e vá em "Configurações PIX".</li>
+      <li>Escolha o tipo de chave (CPF, e-mail, telefone ou aleatória).</li>
+      <li>Digite a chave e salve — ela será criptografada na hora.</li>
+    </ol>
+
+    <div class="article-cta">
+      <p>Quer ver o passo a passo completo?</p>
+      <a class="btn btn-primary" href="/como-funciona.html">Como funciona &rarr;</a>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <p class="footer-small"><a href="/">Início</a> . <a href="/sobre.html">Sobre</a> . <a href="/como-funciona.html">Como funciona</a> . <a href="/suporte.html">Suporte</a></p>
+    <p class="footer-small">(c) 2026 SpiderShop.</p>
+  </footer>
+</body>
+</html>

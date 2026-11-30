@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Minha area | SpiderShop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="fx-layer" aria-hidden="true">
+    <span class="orb orb-1"></span><span class="orb orb-3"></span>
+    <span class="particle p-1"></span><span class="particle p-6"></span><span class="scanlines"></span>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="/"><span>Spider<span class="brand-accent">Shop</span></span></a>
+    <div class="header-actions" id="headerUser">
+      <span class="user-chip" id="userChip"></span>
+      <button class="btn btn-ghost btn-sm" id="btnLogout">Sair</button>
+    </div>
+    <div class="header-actions hidden" id="headerActions">
+      <a class="btn btn-ghost btn-sm" href="/login.html">Entrar</a>
+      <a class="btn btn-primary btn-sm" href="/criar-loja.html">Criar conta</a>
+    </div>
+  </header>
+
+  <main class="area-main">
+    <div class="area-head">
+      <span class="kicker">SUA AREA</span>
+      <h1>Bem-vindo, <span class="gradient-text" id="areaName">lojista</span></h1>
+      <p>Comece por aqui: crie sua loja, configure o PIX e explore os produtos disponíveis.</p>
+    </div>
+
+    <div class="area-grid">
+      <a class="area-card" href="/criar-loja.html">
+        <span class="area-icon">&#127968;</span>
+        <h2>Criar minha loja</h2>
+        <p>Defina o nome, a descrição e configure sua chave PIX com segurança.</p>
+        <span class="topic-link">Começar &rarr;</span>
+      </a>
+      <a class="area-card" href="/produtos.html">
+        <span class="area-icon">&#128230;</span>
+        <h2>Ver produtos</h2>
+        <p>Explore a vitrine de produtos digitais com entrega automática e PIX.</p>
+        <span class="topic-link">Explorar &rarr;</span>
+      </a>
+      <a class="area-card" href="/meus-produtos.html">
+        <span class="area-icon">&#10133;</span>
+        <h2>Criar produtos</h2>
+        <p>Cadastre seus produtos com nome, preço e estoque para começar a vender.</p>
+        <span class="topic-link">Cadastrar &rarr;</span>
+      </a>
+      <a class="area-card" href="/banners.html">
+        <span class="area-icon">&#128444;</span>
+        <h2>Banners da loja</h2>
+        <p>Crie banners com imagem, título e cores para destacar sua loja.</p>
+        <span class="topic-link">Criar banner &rarr;</span>
+      </a>
+      <a class="area-card" href="/suporte.html">
+        <span class="area-icon">&#129302;</span>
+        <h2>Precisa de ajuda?</h2>
+        <p>Converse com nossa assistente IA, disponível 24 horas para você.</p>
+        <span class="topic-link">Abrir suporte &rarr;</span>
+      </a>
+    </div>
+
+    <div class="area-status">
+      <h2>Status da sua loja</h2>
+      <div class="status-row"><span>Conta</span><strong class="ok">Ativa</strong></div>
+      <div class="status-row"><span>Loja</span><strong id="statusLoja">Nao criada</strong></div>
+      <div class="status-row"><span>PIX</span><strong id="statusPix">Nao configurado</strong></div>
+      <div class="status-row"><span>Produtos</span><strong id="statusProdutos">0 cadastrados</strong></div>
+    </div>
+
+    <div class="area-quick">
+      <h2>Produtos em destaque</h2>
+      <div class="area-products" id="areaProducts"></div>
+      <a class="btn btn-outline" href="/produtos.html">Ver todos os produtos &rarr;</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p class="footer-small"><a href="/">Início</a> . <a href="/produtos.html">Produtos</a> . <a href="/suporte.html">Suporte</a></p>
+    <p class="footer-small">(c) 2026 SpiderShop.</p>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+  <script src="/area.js"></script>
+</body>
+</html>

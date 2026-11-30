@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meus produtos | SpiderShop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="fx-layer" aria-hidden="true"><span class="orb orb-1"></span><span class="orb orb-3"></span><span class="particle p-3"></span><span class="scanlines"></span></div>
+
+  <header class="site-header">
+    <a class="brand" href="/"><span>Spider<span class="brand-accent">Shop</span></span></a>
+    <div class="header-actions" id="headerUser">
+      <span class="user-chip" id="userChip"></span>
+      <a class="btn btn-ghost btn-sm" href="/area.html">Minha area</a>
+      <button class="btn btn-ghost btn-sm" id="btnLogout">Sair</button>
+    </div>
+  </header>
+
+  <main class="area-main">
+    <a class="back-link" href="/area.html">&larr; Voltar a minha area</a>
+    <div class="area-head">
+      <span class="kicker">MEUS PRODUTOS</span>
+      <h1>Cadastre e gerencie <span class="gradient-text">seus produtos</span></h1>
+      <p>Adicione produtos com nome, preço e estoque. Eles ficam disponíveis na sua loja e no painel.</p>
+    </div>
+
+    <div class="dashboard-grid">
+      <article class="panel">
+        <div class="panel-head"><h3>Novo produto</h3></div>
+        <form id="productFormPage" class="form-stack">
+          <label>Nome do produto
+            <input type="text" id="productName" placeholder="Ex.: Pack de logos" maxlength="80" required />
+          </label>
+          <label>Preço (R$)
+            <input type="number" id="productPrice" placeholder="0,00" step="0.01" min="0.01" required />
+          </label>
+          <label>Estoque
+            <input type="number" id="productStock" placeholder="Quantidade" min="0" value="1" required />
+          </label>
+          <button class="btn btn-primary" type="submit">Adicionar produto</button>
+        </form>
+      </article>
+
+      <article class="panel">
+        <div class="panel-head"><h3>Produtos cadastrados</h3><span class="status-pill" id="countProdutos">0</span></div>
+        <ul class="list" id="productListPage"><li class="empty">Nenhum produto cadastrado.</li></ul>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p class="footer-small"><a href="/area.html">Minha area</a> . <a href="/produtos.html">Vitrine</a> . <a href="/suporte.html">Suporte</a></p>
+    <p class="footer-small">(c) 2026 SpiderShop.</p>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+  <script src="/meus-produtos.js"></script>
+</body>
+</html>

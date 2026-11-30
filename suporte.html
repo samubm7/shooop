@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Suporte IA | SpiderShop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="fx-layer" aria-hidden="true"><span class="orb orb-1"></span><span class="particle p-4"></span><span class="particle p-6"></span></div>
+  <header class="site-header">
+    <a class="brand" href="/"><span>Spider<span class="brand-accent">Shop</span></span></a>
+    <div class="header-actions">
+      <a class="btn btn-ghost btn-sm" href="/produtos.html">Produtos</a>
+      <a class="btn btn-ghost btn-sm" href="/login.html">Entrar</a>
+      <a class="btn btn-primary btn-sm" href="/criar-loja.html">Criar conta</a>
+    </div>
+  </header>
+  <main class="article-page">
+    <a class="back-link" href="/">&larr; Voltar ao início</a>
+    <span class="kicker">04 / SUPORTE IA</span>
+    <h1>Suporte <span class="gradient-text">IA 24 horas</span></h1>
+    <p class="lead">Nossa assistente virtual está disponível a qualquer hora para responder perguntas básicas sobre a loja, o PIX, a segurança e o cadastro.</p>
+
+    <h2>O que a assistente responde</h2>
+    <ul class="article-list">
+      <li>Como funciona a SpiderShop.</li>
+      <li>Como criar conta e configurar sua loja.</li>
+      <li>Como configurar o PIX com segurança.</li>
+      <li>Como a proteção dos dados funciona.</li>
+      <li>Como acompanhar pedidos e entregas.</li>
+    </ul>
+
+    <h2>Converse agora</h2>
+    <p>Digite sua pergunta no campo abaixo e a assistente responde na hora. Ela funciona localmente e, se configurada, também pode usar inteligência artificial avançada.</p>
+
+    <div class="support-chat" id="supportChatBox">
+      <div class="support-messages" id="supportMessages">
+        <div class="msg bot">Olá! Sou a assistente da SpiderShop. Posso te ajudar com a loja, PIX, segurança ou cadastro. O que você quer saber?</div>
+      </div>
+      <div class="support-quick" id="supportQuick">
+        <button>Como funciona a loja?</button>
+        <button>Como configurar o PIX?</button>
+        <button>A loja é confiável?</button>
+      </div>
+      <form class="support-form" id="supportForm">
+        <input type="text" id="supportInput" placeholder="Digite sua pergunta..." maxlength="500" autocomplete="off" />
+        <button class="btn btn-primary btn-sm" type="submit">Enviar</button>
+      </form>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <p class="footer-small"><a href="/">Início</a> . <a href="/sobre.html">Sobre</a> . <a href="/seguranca.html">Segurança</a> . <a href="/como-funciona.html">Como funciona</a></p>
+    <p class="footer-small">(c) 2026 SpiderShop.</p>
+  </footer>
+
+  <script src="/support.js"></script>
+</body>
+</html>

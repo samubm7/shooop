@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Produtos | SpiderShop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="fx-layer" aria-hidden="true">
+    <span class="orb orb-1"></span><span class="orb orb-3"></span>
+    <span class="particle p-1"></span><span class="particle p-6"></span><span class="scanlines"></span>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="/"><span>Spider<span class="brand-accent">Shop</span></span></a>
+    <div class="header-actions" id="headerActions">
+      <a class="btn btn-ghost btn-sm" href="/produtos.html">Produtos</a>
+      <a class="btn btn-ghost btn-sm" href="/login.html">Entrar</a>
+      <a class="btn btn-primary btn-sm" href="/criar-loja.html">Criar loja</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="shop-section" id="vitrine" style="padding-top:80px;border-top:none">
+      <div class="section-head">
+        <span class="kicker">COMPRE COM SEGURANCA</span>
+        <h2>Feitos para <span class="gradient-text">você</span></h2>
+        <p>Produtos digitais com entrega automatica e pagamento via PIX. Escolha, compre e receba na hora.</p>
+      </div>
+
+      <div class="shop-toolbar">
+        <div class="shop-filters" id="shopFilters">
+          <button class="active" data-cat="todos">Todos</button>
+          <button data-cat="design">Design</button>
+          <button data-cat="codigo">Codigo</button>
+          <button data-cat="negocio">Negocio</button>
+        </div>
+        <button class="btn btn-outline btn-sm" id="btnCart">Carrinho <span class="cart-count" id="cartCount">0</span></button>
+      </div>
+
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+  </main>
+
+  <div class="modal-overlay hidden" id="productModal">
+    <div class="modal product-modal">
+      <button class="modal-close" id="closeProduct" aria-label="Fechar">x</button>
+      <div class="product-visual" id="pmVisual"></div>
+      <span class="product-badge" id="pmBadge"></span>
+      <h2 id="pmName"></h2>
+      <p class="modal-sub" id="pmDesc"></p>
+      <div class="pm-meta"><span id="pmCategory"></span><span id="pmRating"></span></div>
+      <div class="pm-price" id="pmPrice"></div>
+      <button class="btn btn-primary btn-block" id="pmAdd">Adicionar ao carrinho</button>
+      <div class="pm-trust">Entrega automatica . PIX seguro . 7 dias de garantia</div>
+    </div>
+  </div>
+
+  <div class="cart-overlay hidden" id="cartOverlay"></div>
+  <aside class="cart-drawer hidden" id="cartDrawer" aria-label="Carrinho">
+    <div class="cart-head"><h3>Seu carrinho</h3><button id="closeCart" aria-label="Fechar">x</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-foot">
+      <div class="cart-total"><span>Total</span><strong id="cartTotal">R$ 0,00</strong></div>
+      <button class="btn btn-primary btn-block" id="btnCheckout">Finalizar com PIX</button>
+      <span class="cart-secure">Pagamento protegido com criptografia AES-256</span>
+    </div>
+  </aside>
+
+  <div class="modal-overlay hidden" id="checkoutModal">
+    <div class="modal checkout-modal">
+      <button class="modal-close" id="closeCheckout" aria-label="Fechar">x</button>
+      <span class="kicker">PAGAMENTO VIA PIX</span>
+      <h2>Falta pouco!</h2>
+      <p class="modal-sub">Escaneie o QR Code ou copie a chave abaixo.</p>
+      <div class="pix-qr" id="pixQr"></div>
+      <div class="pix-key-box"><span id="pixKeyText">spidershop@pix.com</span><button class="btn btn-sm btn-outline" id="btnCopyPix">Copiar</button></div>
+      <div class="checkout-status" id="checkoutStatus">Aguardando pagamento...</div>
+      <button class="btn btn-primary btn-block" id="btnPaid">Ja paguei</button>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <footer class="site-footer">
+    <p>Sua loja 100% confiavel . Dados protegidos com criptografia.</p>
+    <p class="footer-small"><a href="/">Voltar ao inicio</a></p>
+  </footer>
+
+  <script src="/shop.js"></script>
+</body>
+</html>

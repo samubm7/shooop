@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Banners | SpiderShop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="fx-layer" aria-hidden="true"><span class="orb orb-1"></span><span class="orb orb-3"></span><span class="scanlines"></span></div>
+
+  <header class="site-header">
+    <a class="brand" href="/"><span>Spider<span class="brand-accent">Shop</span></span></a>
+    <div class="header-actions" id="headerUser">
+      <span class="user-chip" id="userChip"></span>
+      <a class="btn btn-ghost btn-sm" href="/area.html">Minha area</a>
+      <button class="btn btn-ghost btn-sm" id="btnLogout">Sair</button>
+    </div>
+  </header>
+
+  <main class="area-main">
+    <a class="back-link" href="/area.html">&larr; Voltar a minha area</a>
+    <div class="area-head">
+      <span class="kicker">BANNERS</span>
+      <h1>Crie banners para <span class="gradient-text">sua loja</span></h1>
+      <p>Personalize imagem, titulo, descricao e cores. Veja o resultado ao vivo e salve seus banners.</p>
+    </div>
+
+    <div class="dashboard-grid">
+      <article class="panel">
+        <div class="panel-head"><h3>Editor de banner</h3></div>
+        <form id="bannerForm" class="form-stack">
+          <label>Titulo
+            <input type="text" id="bannerTitle" placeholder="Ex.: Super oferta da semana" maxlength="60" value="Bem-vindo a minha loja" />
+          </label>
+          <label>Descricao
+            <textarea id="bannerDesc" placeholder="Texto de apoio..." maxlength="140" rows="2">Produtos digitais com entrega automatica</textarea>
+          </label>
+          <label>Imagem de fundo (URL ou upload)
+            <input type="text" id="bannerImage" placeholder="https://..." />
+            <input type="file" id="bannerFile" accept="image/*" />
+          </label>
+          <label>Cor de fundo
+            <input type="color" id="bannerColor" value="#e11d2e" style="height:46px;padding:4px" />
+          </label>
+          <label>Cor do texto
+            <input type="color" id="bannerTextColor" value="#ffffff" style="height:46px;padding:4px" />
+          </label>
+          <button class="btn btn-primary" type="button" id="btnSaveBanner">Salvar banner</button>
+        </form>
+      </article>
+
+      <article class="panel">
+        <div class="panel-head"><h3>Prévia ao vivo</h3><span class="status-pill ok">AO VIVO</span></div>
+        <div class="banner-preview" id="bannerPreview">
+          <div class="banner-overlay"></div>
+          <div class="banner-content">
+            <span class="banner-kicker">SPIDERSHOP</span>
+            <h2 id="previewTitle">Bem-vindo a minha loja</h2>
+            <p id="previewDesc">Produtos digitais com entrega automatica</p>
+            <span class="banner-cta">Confira agora</span>
+          </div>
+        </div>
+        <div class="banner-actions">
+          <button class="btn btn-outline btn-sm" id="btnResetBanner">Restaurar</button>
+        </div>
+      </article>
+    </div>
+
+    <section class="banner-saved">
+      <h2>Meus banners</h2>
+      <div class="banner-list" id="bannerList"><p class="empty">Nenhum banner salvo ainda.</p></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="footer-small"><a href="/area.html">Minha area</a> . <a href="/produtos.html">Vitrine</a> . <a href="/suporte.html">Suporte</a></p>
+    <p class="footer-small">(c) 2026 SpiderShop.</p>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+  <script src="/banners.js"></script>
+</body>
+</html>
